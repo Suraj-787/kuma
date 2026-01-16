@@ -1,0 +1,88 @@
+\babel@toc {english}{}\relax 
+\thispagestyle {empty}
+\contentsline {chapter}{\hbox to\@tempdima {\hfil }Abstract}{5}{chapter*.2}%
+\contentsline {chapter}{\hbox to\@tempdima {\hfil }List of Figures}{v}{chapter*.2}%
+\contentsline {chapter}{\hbox to\@tempdima {\hfil }List of Tables}{vi}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Motivation}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Objective of the project}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Organisation of the report}{4}{section.1.3}%
+\contentsline {chapter}{\numberline {2}Literature Survey}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Conversational AI and Virtual Assistants}{6}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Large Language Models and Agent Frameworks}{7}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Google Gemini and Multimodal AI}{7}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Speech Processing Technologies}{8}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Image Understanding and Vision AI}{9}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Message Queue Architectures}{9}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Containerization and Deployment}{10}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Web Application Technologies}{10}{section.2.8}%
+\contentsline {chapter}{\numberline {3}System Design \& Methodology}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Functional \& Non-Functional Requirements}{12}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Functional Requirements}{12}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Non-Functional Requirements}{13}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}List of Hardware \& Software Requirements}{13}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Hardware Requirements}{13}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Software Requirements}{14}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}System Architecture}{14}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}High-Level Overview}{15}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Detailed Architecture}{16}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Redis Queue Architecture}{18}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Voice Processing Architecture}{19}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Docker Deployment Architecture}{21}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Data Flow Diagrams}{22}{section.3.7}%
+\contentsline {subsection}{\numberline {3.7.1}Context Diagram}{22}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {3.7.2}System Data Flow Diagram}{23}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {3.7.3}Agent Processing Data Flow}{23}{subsection.3.7.3}%
+\contentsline {subsection}{\numberline {3.7.4}Voice Processing Data Flow}{24}{subsection.3.7.4}%
+\contentsline {subsection}{\numberline {3.7.5}Image Processing Data Flow}{25}{subsection.3.7.5}%
+\contentsline {section}{\numberline {3.8}Algorithms}{25}{section.3.8}%
+\contentsline {subsection}{\numberline {3.8.1}Chat Processing Algorithm}{25}{subsection.3.8.1}%
+\contentsline {subsection}{\numberline {3.8.2}Agent Selection Algorithm}{26}{subsection.3.8.2}%
+\contentsline {subsection}{\numberline {3.8.3}Redis Queue Processing Algorithm}{26}{subsection.3.8.3}%
+\contentsline {subsection}{\numberline {3.8.4}Voice Processing Algorithm}{27}{subsection.3.8.4}%
+\contentsline {subsection}{\numberline {3.8.5}Image Analysis Algorithm}{27}{subsection.3.8.5}%
+\contentsline {subsection}{\numberline {3.8.6}Memory Management Algorithm}{28}{subsection.3.8.6}%
+\contentsline {subsection}{\numberline {3.8.7}Google Services Connection Flow}{28}{subsection.3.8.7}%
+\contentsline {chapter}{\numberline {4}Implementation Details}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Backend Implementation}{29}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Project Setup}{29}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Database Design}{29}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}API Endpoints}{29}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}AI Integration}{30}{subsection.4.1.4}%
+\contentsline {subsection}{\numberline {4.1.5}Voice Processing Implementation}{30}{subsection.4.1.5}%
+\contentsline {subsection}{\numberline {4.1.6}Vision and Image Processing}{31}{subsection.4.1.6}%
+\contentsline {subsection}{\numberline {4.1.7}Redis Queue Implementation}{31}{subsection.4.1.7}%
+\contentsline {subsection}{\numberline {4.1.8}Google Services Integration}{31}{subsection.4.1.8}%
+\contentsline {subsection}{\numberline {4.1.9}Other External Services}{32}{subsection.4.1.9}%
+\contentsline {subsection}{\numberline {4.1.10}Docker Containerization}{32}{subsection.4.1.10}%
+\contentsline {section}{\numberline {4.2}Frontend Implementation}{32}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Project Setup}{32}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}State Management}{33}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}UI Components}{33}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}API Integration}{33}{subsection.4.2.4}%
+\contentsline {section}{\numberline {4.3}Security Implementation}{34}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Code Snippets}{34}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Results}{35}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Screenshots}{35}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Analysis}{37}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Performance Metrics}{37}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Comparison with Existing Systems}{38}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Testing Results}{38}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}User Feedback}{40}{subsection.5.2.4}%
+\contentsline {chapter}{\numberline {6}Conclusion \& Future Enhancement}{41}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Conclusion}{41}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Future Enhancement}{42}{section.6.2}%
+\contentsline {chapter}{Bibliography}{44}{chapter*.20}%
+\contentsline {chapter}{Appendices}{50}{section*.21}%
+\contentsline {chapter}{\numberline {A}Sustainable Development Goals addressed}{51}{appendix.1.A}%
+\contentsline {chapter}{\numberline {B}Self-Assesment of the Project}{52}{appendix.1.B}%
+\contentsline {chapter}{\numberline {C}System Technology Stack}{54}{appendix.1.C}%
+\contentsline {section}{\numberline {C.1}Backend Technologies}{54}{section.1.C.1}%
+\contentsline {section}{\numberline {C.2}Frontend Technologies}{54}{section.1.C.2}%
+\contentsline {section}{\numberline {C.3}Infrastructure and Deployment}{55}{section.1.C.3}%
+\contentsline {chapter}{\numberline {D}Installation Guide}{56}{appendix.1.D}%
+\contentsline {section}{\numberline {D.1}Prerequisites}{56}{section.1.D.1}%
+\contentsline {section}{\numberline {D.2}Quick Start with Docker}{56}{section.1.D.2}%
+\contentsline {section}{\numberline {D.3}Manual Installation}{57}{section.1.D.3}%
+\contentsline {chapter}{\numberline {E}Project Source Code}{58}{appendix.1.E}%
+\contentsline {section}{\numberline {E.1}Repository Structure}{58}{section.1.E.1}%

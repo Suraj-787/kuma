@@ -1,0 +1,41 @@
+# =============================================================================
+# Kuma-Pi Requirements
+# =============================================================================
+# Install: pip install -r requirements.txt
+# Note: Requires Python 3.11+ (tested on 3.13)
+# Note: Requires ffmpeg installed on system (winget install ffmpeg / apt install ffmpeg)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Core Dependencies
+# -----------------------------------------------------------------------------
+httpx>=0.25.0                  # Async HTTP client for API calls
+python-dotenv>=1.0.0           # Environment variable loading
+pydantic>=2.0.0                # Data validation
+pydantic-settings>=2.0.0       # Settings management
+loguru>=0.7.0                  # Logging
+
+# -----------------------------------------------------------------------------
+# Audio Processing (Python 3.13 compatible - using sounddevice)
+# -----------------------------------------------------------------------------
+sounddevice>=0.5.0             # Audio playback & recording (cross-platform)
+soundfile>=0.13.0              # Audio file I/O
+numpy>=2.0.0                   # Audio data processing
+
+# -----------------------------------------------------------------------------
+# Speech Processing (Sarvam AI)
+# -----------------------------------------------------------------------------
+# No additional packages needed - uses httpx for API calls
+
+# -----------------------------------------------------------------------------
+# Optional: Raspberry Pi Hardware
+# -----------------------------------------------------------------------------
+# Uncomment these on Raspberry Pi only:
+# RPi.GPIO>=0.7.0              # GPIO control for buttons/LEDs
+# rpi-ws281x>=5.0.0            # NeoPixel LED support
+
+# -----------------------------------------------------------------------------
+# Development & Testing
+# -----------------------------------------------------------------------------
+# pytest>=7.0.0                # Testing framework (optional)
+# pytest-asyncio>=0.23.0       # Async test support (optional)

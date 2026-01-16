@@ -1,0 +1,44 @@
+Possible Patent filing technology
+Title: ARTIFICIAL INTELLIGENCE BASED DYNAMIC SPREADING FACTOR ALLOCATION FOR LoRaWAN BASED IoT NETWORKS
+Criteria of analysis: Network performance (Throughput, Latency, Packet Loss, etc.,) and Spreading Factor Optimization (Optimal Spreading Factor and Data Rate Selection)
+Sl.No
+Criteria
+Description
+1
+Prior Art
+Spreading factor allocation and data rate adaptions is done by adaptive dynamic mechanisms for optimal allocation to improve performance of the network.
+2
+State of Prior art
+Techniques like adaptive mechanisms and machine learning based algorithms are used to adjust the spreading factor and data rate by considering few factors.
+3
+Problem with prior art
+	•	Complexity in terms of decision-making, execution, and real-time monitoring.
+	•	ML models finds difficult to adapt dynamic network conditions.
+4
+Novel feature that solves the prior art problem
+	•	AI reinforcement learning algorithm called Q-learning is used at the end devices and in the network server to adapt the dynamic network and complex conditions.
+	•	Decision Tree and Random Forest algorithm is used at the server for making the final decision of SF allocation to the end devices by the server.
+5
+Claim the Crux of Innovation
+	•	The system and method to design dynamic spreading factor allocation through the implementation of AI-enabled LoRaWAN static, quasi and mobile networks comprises of:
+
+	•	End Devices (EDs)
+	•	Gateways
+	•	Network Server
+
+	•	The system and method of claim 1, static, quasi and mobile EDs, independently decides the initial spreading factor using AI algorithms, ensuring the optimal allocation of SF in LoRaWAN network.
+
+	•	The system and method of claim 1, network server, allocates the spreading factor to the end devices from the set of multiple EDs initial SF by using AI algorithms, ensuring the reliability and scalability of the LoRaWAN network.
+
+	•	The system and method of claim 1, quasi and mobile EDs, movement periodically predicted and analyzed using AI algorithms, ensuring optimal SF allocation to the dynamic EDs in the LoRaWAN network.
+
+	•	The system and method of claim 1, network server will continuously predict the movement of the end devices using AI algorithms, enabling dynamic adjustment of spreading factor in the quasi and mobile LoRaWAN networks.
+
+6
+If possible, Prototype or Proof of Concept
+
+7
+One problem-one solution
+Problem: Dynamic Spreading Factor allocation in LoRaWAN
+Solution: Reinforcement based learning and machine learning algorithms for SF allocation.
+
